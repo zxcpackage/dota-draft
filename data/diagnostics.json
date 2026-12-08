@@ -1,12 +1,27 @@
 {
-  "started": "2026-12-07T01:52:46.726Z",
+  "started": "2026-12-08T06:45:38.927Z",
   "sections": {
     "matchups": {
-      "ALL": "fresh",
-      "HERALD_GUARDIAN": "fresh",
-      "CRUSADER_ARCHON": "fresh",
-      "LEGEND_ANCIENT": "fresh",
-      "DIVINE_IMMORTAL": "fresh"
+      "ALL": {
+        "heroes": 127,
+        "failed": 0
+      },
+      "HERALD_GUARDIAN": {
+        "heroes": 127,
+        "failed": 0
+      },
+      "CRUSADER_ARCHON": {
+        "heroes": 127,
+        "failed": 0
+      },
+      "LEGEND_ANCIENT": {
+        "heroes": 127,
+        "failed": 0
+      },
+      "DIVINE_IMMORTAL": {
+        "heroes": 127,
+        "failed": 0
+      }
     },
     "daily": {
       "ALL": {
@@ -91,5 +106,5 @@
       "DIVINE_IMMORTAL": "fresh"
     }
   },
-  "finished": "2026-12-07T01:53:26.303Z"
+  "finished": "2026-12-08T07:04:48.656Z"
 }
