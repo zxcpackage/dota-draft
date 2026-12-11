@@ -1,48 +1,48 @@
 {
-  "started": "2026-12-08T06:45:38.927Z",
+  "started": "2026-12-11T10:15:23.422Z",
   "sections": {
     "matchups": {
       "ALL": {
-        "heroes": 127,
+        "heroes": 128,
         "failed": 0
       },
       "HERALD_GUARDIAN": {
-        "heroes": 127,
+        "heroes": 128,
         "failed": 0
       },
       "CRUSADER_ARCHON": {
-        "heroes": 127,
+        "heroes": 128,
         "failed": 0
       },
       "LEGEND_ANCIENT": {
-        "heroes": 127,
+        "heroes": 128,
         "failed": 0
       },
       "DIVINE_IMMORTAL": {
-        "heroes": 127,
+        "heroes": 128,
         "failed": 0
       }
     },
     "daily": {
       "ALL": {
         "days": 29,
-        "heroes": 127
+        "heroes": 128
       },
       "HERALD_GUARDIAN": {
         "days": 29,
-        "heroes": 127
+        "heroes": 128
       },
       "CRUSADER_ARCHON": {
         "days": 29,
-        "heroes": 127
+        "heroes": 128
       },
       "LEGEND_ANCIENT": {
         "days": 29,
-        "heroes": 127
+        "heroes": 128
       },
       "DIVINE_IMMORTAL": {
         "days": 29,
-        "heroes": 127
+        "heroes": 128
       }
     },
     "time": {
@@ -99,12 +99,27 @@
       }
     },
     "lane": {
-      "ALL": "fresh",
-      "HERALD_GUARDIAN": "fresh",
-      "CRUSADER_ARCHON": "fresh",
-      "LEGEND_ANCIENT": "fresh",
-      "DIVINE_IMMORTAL": "fresh"
+      "ALL": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "HERALD_GUARDIAN": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "CRUSADER_ARCHON": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "LEGEND_ANCIENT": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "DIVINE_IMMORTAL": {
+        "heroes": 128,
+        "failed": 0
+      }
     }
   },
-  "finished": "2026-12-08T07:04:48.656Z"
+  "finished": "2026-12-11T10:39:48.713Z"
 }
