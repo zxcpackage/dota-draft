@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-12T10:32:30.163Z",
+  "started": "2026-12-13T08:34:59.765Z",
   "sections": {
     "matchups": {
       "ALL": "fresh",
@@ -51,7 +51,7 @@
         ]
       },
       "HERALD_GUARDIAN": {
-        "rows": 9720,
+        "rows": 9723,
         "heroes": 128,
         "minutes": [
           0,
@@ -75,7 +75,7 @@
         ]
       },
       "DIVINE_IMMORTAL": {
-        "rows": 9712,
+        "rows": 9720,
         "heroes": 128,
         "minutes": [
           0,
@@ -91,5 +91,5 @@
       "DIVINE_IMMORTAL": "fresh"
     }
   },
-  "finished": "2026-12-12T10:33:10.994Z"
+  "finished": "2026-12-13T08:35:29.110Z"
 }
