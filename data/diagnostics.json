@@ -1,32 +1,47 @@
 {
-  "started": "2026-12-14T08:59:28.149Z",
+  "started": "2026-12-15T14:58:41.807Z",
   "sections": {
     "matchups": {
-      "ALL": "fresh",
-      "HERALD_GUARDIAN": "fresh",
-      "CRUSADER_ARCHON": "fresh",
-      "LEGEND_ANCIENT": "fresh",
-      "DIVINE_IMMORTAL": "fresh"
+      "ALL": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "HERALD_GUARDIAN": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "CRUSADER_ARCHON": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "LEGEND_ANCIENT": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "DIVINE_IMMORTAL": {
+        "heroes": 124,
+        "failed": 0
+      }
     },
     "daily": {
       "ALL": {
-        "days": 29,
+        "days": 30,
         "heroes": 128
       },
       "HERALD_GUARDIAN": {
-        "days": 29,
+        "days": 30,
         "heroes": 128
       },
       "CRUSADER_ARCHON": {
-        "days": 29,
+        "days": 30,
         "heroes": 128
       },
       "LEGEND_ANCIENT": {
-        "days": 29,
+        "days": 30,
         "heroes": 128
       },
       "DIVINE_IMMORTAL": {
-        "days": 29,
+        "days": 30,
         "heroes": 128
       }
     },
@@ -51,7 +66,7 @@
         ]
       },
       "HERALD_GUARDIAN": {
-        "rows": 9727,
+        "rows": 9728,
         "heroes": 128,
         "minutes": [
           0,
@@ -84,12 +99,27 @@
       }
     },
     "lane": {
-      "ALL": "fresh",
-      "HERALD_GUARDIAN": "fresh",
-      "CRUSADER_ARCHON": "fresh",
-      "LEGEND_ANCIENT": "fresh",
-      "DIVINE_IMMORTAL": "fresh"
+      "ALL": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "HERALD_GUARDIAN": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "CRUSADER_ARCHON": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "LEGEND_ANCIENT": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "DIVINE_IMMORTAL": {
+        "heroes": 128,
+        "failed": 0
+      }
     }
   },
-  "finished": "2026-12-14T08:59:59.400Z"
+  "finished": "2026-12-15T15:26:16.077Z"
 }
