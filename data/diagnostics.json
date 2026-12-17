@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-17T01:25:18.246Z",
+  "started": "2026-12-17T23:38:27.998Z",
   "sections": {
     "matchups": {
       "ALL": "fresh",
@@ -10,23 +10,23 @@
     },
     "daily": {
       "ALL": {
-        "days": 29,
+        "days": 30,
         "heroes": 128
       },
       "HERALD_GUARDIAN": {
-        "days": 29,
+        "days": 30,
         "heroes": 128
       },
       "CRUSADER_ARCHON": {
-        "days": 29,
+        "days": 30,
         "heroes": 128
       },
       "LEGEND_ANCIENT": {
-        "days": 29,
+        "days": 30,
         "heroes": 128
       },
       "DIVINE_IMMORTAL": {
-        "days": 29,
+        "days": 30,
         "heroes": 128
       }
     },
@@ -91,5 +91,5 @@
       "DIVINE_IMMORTAL": "fresh"
     }
   },
-  "finished": "2026-12-17T01:25:48.631Z"
+  "finished": "2026-12-17T23:39:00.880Z"
 }
