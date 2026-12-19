@@ -1,12 +1,27 @@
 {
-  "started": "2026-12-17T23:38:27.998Z",
+  "started": "2026-12-18T23:43:10.299Z",
   "sections": {
     "matchups": {
-      "ALL": "fresh",
-      "HERALD_GUARDIAN": "fresh",
-      "CRUSADER_ARCHON": "fresh",
-      "LEGEND_ANCIENT": "fresh",
-      "DIVINE_IMMORTAL": "fresh"
+      "ALL": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "HERALD_GUARDIAN": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "CRUSADER_ARCHON": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "LEGEND_ANCIENT": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "DIVINE_IMMORTAL": {
+        "heroes": 128,
+        "failed": 0
+      }
     },
     "daily": {
       "ALL": {
@@ -43,7 +58,7 @@
         "maxTime"
       ],
       "ALL": {
-        "rows": 9728,
+        "rows": 9725,
         "heroes": 128,
         "minutes": [
           0,
@@ -51,7 +66,7 @@
         ]
       },
       "HERALD_GUARDIAN": {
-        "rows": 9728,
+        "rows": 9422,
         "heroes": 128,
         "minutes": [
           0,
@@ -59,7 +74,7 @@
         ]
       },
       "CRUSADER_ARCHON": {
-        "rows": 9728,
+        "rows": 9706,
         "heroes": 128,
         "minutes": [
           0,
@@ -67,7 +82,7 @@
         ]
       },
       "LEGEND_ANCIENT": {
-        "rows": 9728,
+        "rows": 9699,
         "heroes": 128,
         "minutes": [
           0,
@@ -75,7 +90,7 @@
         ]
       },
       "DIVINE_IMMORTAL": {
-        "rows": 9728,
+        "rows": 9618,
         "heroes": 128,
         "minutes": [
           0,
@@ -84,12 +99,27 @@
       }
     },
     "lane": {
-      "ALL": "fresh",
-      "HERALD_GUARDIAN": "fresh",
-      "CRUSADER_ARCHON": "fresh",
-      "LEGEND_ANCIENT": "fresh",
-      "DIVINE_IMMORTAL": "fresh"
+      "ALL": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "HERALD_GUARDIAN": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "CRUSADER_ARCHON": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "LEGEND_ANCIENT": {
+        "heroes": 128,
+        "failed": 0
+      },
+      "DIVINE_IMMORTAL": {
+        "heroes": 128,
+        "failed": 0
+      }
     }
   },
-  "finished": "2026-12-17T23:39:00.880Z"
+  "finished": "2026-12-19T00:09:44.623Z"
 }
