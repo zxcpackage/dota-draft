@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-19T23:01:44.354Z",
+  "started": "2026-12-20T23:34:25.297Z",
   "sections": {
     "matchups": {
       "ALL": "fresh",
@@ -43,7 +43,7 @@
         "maxTime"
       ],
       "ALL": {
-        "rows": 9725,
+        "rows": 9728,
         "heroes": 128,
         "minutes": [
           0,
@@ -51,7 +51,7 @@
         ]
       },
       "HERALD_GUARDIAN": {
-        "rows": 9662,
+        "rows": 9716,
         "heroes": 128,
         "minutes": [
           0,
@@ -59,7 +59,7 @@
         ]
       },
       "CRUSADER_ARCHON": {
-        "rows": 9725,
+        "rows": 9728,
         "heroes": 128,
         "minutes": [
           0,
@@ -67,7 +67,7 @@
         ]
       },
       "LEGEND_ANCIENT": {
-        "rows": 9725,
+        "rows": 9727,
         "heroes": 128,
         "minutes": [
           0,
@@ -75,7 +75,7 @@
         ]
       },
       "DIVINE_IMMORTAL": {
-        "rows": 9673,
+        "rows": 9724,
         "heroes": 128,
         "minutes": [
           0,
@@ -91,5 +91,5 @@
       "DIVINE_IMMORTAL": "fresh"
     }
   },
-  "finished": "2026-12-19T23:02:17.992Z"
+  "finished": "2026-12-20T23:34:58.584Z"
 }
